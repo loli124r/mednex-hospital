@@ -7,6 +7,7 @@ import { useState } from "react";
 import { NAV } from "@/lib/nav";
 import { usePrefs } from "@/lib/prefs";
 import { useDb } from "@/lib/store";
+import { asset } from "@/lib/asset";
 import { search } from "@/lib/derive";
 
 export default function Shell({ children }: { children: React.ReactNode }) {
@@ -34,7 +35,7 @@ export default function Shell({ children }: { children: React.ReactNode }) {
       >
         <div className="p-3">
           <div className="grid place-items-center rounded-2xl bg-white p-2">
-            <img src="/logo.webp" alt="MEDNEX HOSPITAL" className={open ? "w-44" : "w-12 object-cover object-top h-12"} />
+            <img src={asset("/logo.webp")} alt="MEDNEX HOSPITAL" className={open ? "w-44" : "w-12 object-cover object-top h-12"} />
           </div>
         </div>
         <nav className="flex-1 space-y-1 overflow-y-auto px-3 pb-3">

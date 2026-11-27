@@ -3,8 +3,9 @@ import "./globals.css";
 import { Prefs } from "@/lib/prefs";
 import Shell from "@/components/Shell";
 import { Store } from "@/lib/store";
+import { asset } from "@/lib/asset";
 
-export const metadata: Metadata = { title: "MEDNEX HOSPITAL", description: "Intelligent hospital management", icons: { icon: "/logo.webp" } };
+export const metadata: Metadata = { title: "MEDNEX HOSPITAL", description: "Intelligent hospital management", icons: { icon: asset("/logo.webp") } };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
