@@ -1,0 +1,7 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+:root{--bg:255 255 255;--surface:245 247 250;--card:255 255 255;--fg:20 33 61;--mute:107 118 144;--line:228 232 240;--a1:100 37 165;--a2:19 199 208}
+.dark{--bg:8 13 24;--surface:17 27 45;--card:13 22 38;--fg:234 240 251;--mute:143 160 189;--line:30 44 70;--a1:22 119 255;--a2:18 217 229}
+body{background:rgb(var(--bg));color:rgb(var(--fg));transition:background .6s,color .6s}
+.grad-text{background:linear-gradient(135deg,rgb(var(--a1)),rgb(var(--a2)));-webkit-background-clip:text;color:transparent}
+.grad-bg{background:linear-gradient(135deg,rgb(var(--a1)),rgb(var(--a2)))}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
